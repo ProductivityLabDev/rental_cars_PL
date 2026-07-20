@@ -1,0 +1,16 @@
+{
+  "name": "DriveLux",
+  "short_name": "DriveLux",
+  "description": "Premium car rental management",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F172A",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

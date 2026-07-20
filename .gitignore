@@ -1,6 +1,13 @@
 node_modules
 dist
 .DS_Store
-server/public
+.local
+client
+server
+shared
+script
 vite.config.ts.*
 *.tar.gz
+*.bin
+.env
+.env.local
